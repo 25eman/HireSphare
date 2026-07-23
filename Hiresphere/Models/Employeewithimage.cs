@@ -29,7 +29,7 @@ namespace Hiresphere.Models
 
         public string? Description { get; set; }
 
-        public IFormFile Logo { get; set; }
+        public IFormFile path { get; set; }
 
         // Foreign Key
         public string UserId { get; set; }

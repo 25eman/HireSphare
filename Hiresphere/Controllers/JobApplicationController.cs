@@ -1,83 +1,86 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using System.Security.Claims;
+using Hiresphere.Areas.Identity.Data;
+using Hiresphere.Migrations;
+using Hiresphere.Models;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
-
+using Microsoft.EntityFrameworkCore;
+using System.Security.Claims;
+using Microsoft.IdentityModel.Tokens;
 namespace Hiresphere.Controllers
 {
     public class JobApplicationController : Controller
     {
-        // GET: JobApplicationController
-        public ActionResult Index()
+        private readonly ApplicationDbContext context;
+        private readonly IWebHostEnvironment env;
+
+        public JobApplicationController(ApplicationDbContext context, IWebHostEnvironment env)
         {
-            return View();
+            this.context = context;
+            this.env = env;
         }
 
-        // GET: JobApplicationController/Details/5
-        public ActionResult Details(int id)
+        [Authorize]
+        public IActionResult Apply(int id)
         {
-            return View();
-        }
+            var data = context.Job.FirstOrDefault(j => j.Id == id);
 
-        // GET: JobApplicationController/Create
-        public ActionResult Create()
-        {
-            return View();
-        }
+            if (data == null)
+            {
+                return NotFound();
+            }
 
-        // POST: JobApplicationController/Create
+            Jobwithimage model = new Jobwithimage()
+            {
+                JobId = data.Id,
+               JobTitle =data.Title
+            };
+
+            return View(model);
+        }
         [HttpPost]
-        [ValidateAntiForgeryToken]
-        public ActionResult Create(IFormCollection collection)
+        public IActionResult Apply(Jobwithimage job)
         {
-            try
+            if (ModelState.IsValid)
             {
-                return RedirectToAction(nameof(Index));
+                if (job.CV != null)
+                {
+                    string folder = Path.Combine(env.WebRootPath, "Cv");
+
+                    string fileName = Guid.NewGuid().ToString() + "_" + job.CV.FileName;
+
+                    string filePath = Path.Combine(folder, fileName);
+                    job.CV.CopyTo(new FileStream(filePath, FileMode.Create));
+
+                    string userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+
+                    var jobSeeker = context.Jobseeker
+                        .FirstOrDefault(x => x.UserId == userId);
+                    if (jobSeeker == null)
+                    {
+                        return RedirectToAction("Create", "JobSeeker");
+                    }
+                    JobApplication application = new JobApplication()
+                    {
+                        JobId = job.JobId,                  // Hidden field se aayega
+                        JobSeekerId = jobSeeker.Id,      // Logged-in user se niklega
+                        AppliedDate = DateTime.Now,
+                        Status = "Pending",
+                        CoverLetter = "/Cv/" + fileName
+                    };
+
+                    context.JobApplication.Add(application);
+                    context.SaveChanges();
+
+                    return RedirectToAction("Index");
+
+                }
+
+
             }
-            catch
-            {
-                return View();
-            }
+
+            return View(job);
         }
 
-        // GET: JobApplicationController/Edit/5
-        public ActionResult Edit(int id)
-        {
-            return View();
-        }
-
-        // POST: JobApplicationController/Edit/5
-        [HttpPost]
-        [ValidateAntiForgeryToken]
-        public ActionResult Edit(int id, IFormCollection collection)
-        {
-            try
-            {
-                return RedirectToAction(nameof(Index));
-            }
-            catch
-            {
-                return View();
-            }
-        }
-
-        // GET: JobApplicationController/Delete/5
-        public ActionResult Delete(int id)
-        {
-            return View();
-        }
-
-        // POST: JobApplicationController/Delete/5
-        [HttpPost]
-        [ValidateAntiForgeryToken]
-        public ActionResult Delete(int id, IFormCollection collection)
-        {
-            try
-            {
-                return RedirectToAction(nameof(Index));
-            }
-            catch
-            {
-                return View();
-            }
-        }
     }
 }

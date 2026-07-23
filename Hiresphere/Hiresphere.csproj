@@ -19,6 +19,8 @@
 
   <ItemGroup>
     <Folder Include="wwwroot\images\" />
+    <Folder Include="wwwroot\Cv\" />
+    <Folder Include="wwwroot\picture\" />
   </ItemGroup>
 
 </Project>

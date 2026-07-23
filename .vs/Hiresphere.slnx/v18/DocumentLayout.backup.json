@@ -1,42 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "F:\\HireSphare\\",
+  "WorkspaceRootPath": "F:\\vision project\\HireSphare\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|f:\\hiresphare\\hiresphere\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|solutionrelative:hiresphere\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|f:\\vision project\\hiresphare\\hiresphere\\views\\jobseeker\\viewprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|solutionrelative:hiresphere\\views\\jobseeker\\viewprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|f:\\hiresphare\\hiresphere\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|solutionrelative:hiresphere\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|f:\\vision project\\hiresphare\\hiresphere\\controllers\\jobseekercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|solutionrelative:hiresphere\\controllers\\jobseekercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|f:\\hiresphare\\hiresphere\\models\\employeewithimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|solutionrelative:hiresphere\\models\\employeewithimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|f:\\vision project\\hiresphare\\hiresphere\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|solutionrelative:hiresphere\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|f:\\hiresphare\\hiresphere\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|solutionrelative:hiresphere\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|f:\\vision project\\hiresphare\\hiresphere\\views\\jobseeker\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|solutionrelative:hiresphere\\views\\jobseeker\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|f:\\hiresphare\\hiresphere\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|solutionrelative:hiresphere\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|f:\\vision project\\hiresphare\\hiresphere\\views\\jobapplication\\apply.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|solutionrelative:hiresphere\\views\\jobapplication\\apply.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|f:\\hiresphare\\hiresphere\\areas\\identity\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|solutionrelative:hiresphere\\areas\\identity\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|f:\\hiresphare\\hiresphere\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|solutionrelative:hiresphere\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|f:\\hiresphare\\hiresphere\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|solutionrelative:hiresphere\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|f:\\hiresphare\\hiresphere\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|solutionrelative:hiresphere\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|f:\\vision project\\hiresphare\\hiresphere\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C60200CA-49AB-4204-8FE6-0EA24F731D7A}|Hiresphere\\Hiresphere.csproj|solutionrelative:hiresphere\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,112 +50,76 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "F:\\HireSphare\\Hiresphere\\Views\\Employee\\Delete.cshtml",
-              "RelativeDocumentMoniker": "Hiresphere\\Views\\Employee\\Delete.cshtml",
-              "ToolTip": "F:\\HireSphare\\Hiresphere\\Views\\Employee\\Delete.cshtml",
-              "RelativeToolTip": "Hiresphere\\Views\\Employee\\Delete.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-05T18:57:29.306Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Program.cs",
-              "DocumentMoniker": "F:\\HireSphare\\Hiresphere\\Program.cs",
-              "RelativeDocumentMoniker": "Hiresphere\\Program.cs",
-              "ToolTip": "F:\\HireSphare\\Hiresphere\\Program.cs",
-              "RelativeToolTip": "Hiresphere\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-04T04:54:25.85Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "F:\\HireSphare\\Hiresphere\\Views\\Employee\\Create.cshtml",
-              "RelativeDocumentMoniker": "Hiresphere\\Views\\Employee\\Create.cshtml",
-              "ToolTip": "F:\\HireSphare\\Hiresphere\\Views\\Employee\\Create.cshtml",
-              "RelativeToolTip": "Hiresphere\\Views\\Employee\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-03T05:23:11.15Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Employee.cs",
-              "DocumentMoniker": "F:\\HireSphare\\Hiresphere\\Models\\Employee.cs",
-              "RelativeDocumentMoniker": "Hiresphere\\Models\\Employee.cs",
-              "ToolTip": "F:\\HireSphare\\Hiresphere\\Models\\Employee.cs",
-              "RelativeToolTip": "Hiresphere\\Models\\Employee.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAUwCkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-03T05:17:25.469Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Employeewithimage.cs",
-              "DocumentMoniker": "F:\\HireSphare\\Hiresphere\\Models\\Employeewithimage.cs",
-              "RelativeDocumentMoniker": "Hiresphere\\Models\\Employeewithimage.cs",
-              "ToolTip": "F:\\HireSphare\\Hiresphere\\Models\\Employeewithimage.cs",
-              "RelativeToolTip": "Hiresphere\\Models\\Employeewithimage.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAxwCkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-03T05:20:02.755Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "EmployeeController.cs",
-              "DocumentMoniker": "F:\\HireSphare\\Hiresphere\\Controllers\\EmployeeController.cs",
-              "RelativeDocumentMoniker": "Hiresphere\\Controllers\\EmployeeController.cs",
-              "ToolTip": "F:\\HireSphare\\Hiresphere\\Controllers\\EmployeeController.cs",
-              "RelativeToolTip": "Hiresphere\\Controllers\\EmployeeController.cs",
-              "ViewState": "AgIAAFkAAAAAAAAAAAAowEYAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-02T19:03:27.44Z",
+              "Title": "viewprofile.cshtml",
+              "DocumentMoniker": "F:\\vision project\\HireSphare\\Hiresphere\\Views\\Jobseeker\\viewprofile.cshtml",
+              "RelativeDocumentMoniker": "Hiresphere\\Views\\Jobseeker\\viewprofile.cshtml",
+              "ToolTip": "F:\\vision project\\HireSphare\\Hiresphere\\Views\\Jobseeker\\viewprofile.cshtml",
+              "RelativeToolTip": "Hiresphere\\Views\\Jobseeker\\viewprofile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-23T11:43:56.021Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "F:\\HireSphare\\Hiresphere\\Areas\\Identity\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "Hiresphere\\Areas\\Identity\\Data\\ApplicationDbContext.cs",
-              "ToolTip": "F:\\HireSphare\\Hiresphere\\Areas\\Identity\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "Hiresphere\\Areas\\Identity\\Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAIwFoAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-04T05:06:26.472Z"
+              "DocumentIndex": 2,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "F:\\vision project\\HireSphare\\Hiresphere\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Hiresphere\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "F:\\vision project\\HireSphare\\Hiresphere\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Hiresphere\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-23T11:32:02.176Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "F:\\HireSphare\\Hiresphere\\Views\\Employee\\Index.cshtml",
-              "RelativeDocumentMoniker": "Hiresphere\\Views\\Employee\\Index.cshtml",
-              "ToolTip": "F:\\HireSphare\\Hiresphere\\Views\\Employee\\Index.cshtml",
-              "RelativeToolTip": "Hiresphere\\Views\\Employee\\Index.cshtml",
-              "ViewState": "AgIAAEgAAAAAAAAAAAAAAE0AAAAPAAAAAAAAAA==",
+              "Title": "create.cshtml",
+              "DocumentMoniker": "F:\\vision project\\HireSphare\\Hiresphere\\Views\\Jobseeker\\create.cshtml",
+              "RelativeDocumentMoniker": "Hiresphere\\Views\\Jobseeker\\create.cshtml",
+              "ToolTip": "F:\\vision project\\HireSphare\\Hiresphere\\Views\\Jobseeker\\create.cshtml",
+              "RelativeToolTip": "Hiresphere\\Views\\Jobseeker\\create.cshtml",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAUwM8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-05T18:36:40.304Z"
+              "WhenOpened": "2026-07-23T10:00:54.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JobseekerController.cs",
+              "DocumentMoniker": "F:\\vision project\\HireSphare\\Hiresphere\\Controllers\\JobseekerController.cs",
+              "RelativeDocumentMoniker": "Hiresphere\\Controllers\\JobseekerController.cs",
+              "ToolTip": "F:\\vision project\\HireSphare\\Hiresphere\\Controllers\\JobseekerController.cs",
+              "RelativeToolTip": "Hiresphere\\Controllers\\JobseekerController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAEkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T09:52:18.109Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "F:\\HireSphare\\Hiresphere\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "RelativeDocumentMoniker": "Hiresphere\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "ToolTip": "F:\\HireSphare\\Hiresphere\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "RelativeToolTip": "Hiresphere\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
-              "ViewState": "AgIAAD4AAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Title": "Apply.cshtml",
+              "DocumentMoniker": "F:\\vision project\\HireSphare\\Hiresphere\\Views\\JobApplication\\Apply.cshtml",
+              "RelativeDocumentMoniker": "Hiresphere\\Views\\JobApplication\\Apply.cshtml",
+              "ToolTip": "F:\\vision project\\HireSphare\\Hiresphere\\Views\\JobApplication\\Apply.cshtml",
+              "RelativeToolTip": "Hiresphere\\Views\\JobApplication\\Apply.cshtml",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAAAM4AAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-04T08:11:24.036Z"
+              "WhenOpened": "2026-07-23T09:21:10.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\vision project\\HireSphare\\Hiresphere\\appsettings.json",
+              "RelativeDocumentMoniker": "Hiresphere\\appsettings.json",
+              "ToolTip": "F:\\vision project\\HireSphare\\Hiresphere\\appsettings.json",
+              "RelativeToolTip": "Hiresphere\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-23T08:37:45.239Z"
             }
           ]
         }

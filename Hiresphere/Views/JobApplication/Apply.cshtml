@@ -1,0 +1,223 @@
+﻿@model Hiresphere.Models.Jobwithimage
+
+@{
+    ViewData["Title"] = "Apply Job";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Apply Job | HireSphere</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        body{
+
+            background:linear-gradient(135deg,#10A37F,#0E8F6F);
+            min-height:100vh;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            padding:40px;
+
+        }
+
+        .apply-card{
+
+            width:700px;
+            background:#fff;
+            border-radius:25px;
+            padding:40px;
+            box-shadow:0 25px 50px rgba(0,0,0,.2);
+
+        }
+
+        .logo{
+
+            width:90px;
+            height:90px;
+
+            margin:auto;
+
+            border-radius:50%;
+
+            background:#10A37F;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            color:white;
+            font-size:35px;
+
+            margin-bottom:20px;
+
+        }
+
+        h2{
+
+            text-align:center;
+            font-weight:bold;
+            color:#222;
+
+        }
+
+        p{
+
+            text-align:center;
+            color:#666;
+            margin-bottom:30px;
+
+        }
+
+        label{
+
+            font-weight:600;
+            margin-bottom:8px;
+
+        }
+
+        .form-control,
+        .form-select{
+
+            height:50px;
+            border-radius:12px;
+
+        }
+
+        textarea{
+
+            height:130px !important;
+
+        }
+
+        .form-control:focus,
+        .form-select:focus{
+
+            border-color:#10A37F;
+            box-shadow:0 0 10px rgba(16,163,127,.25);
+
+        }
+
+        .btn-apply{
+
+            background:#10A37F;
+            color:white;
+            height:50px;
+            border:none;
+            border-radius:30px;
+            font-weight:bold;
+            transition:.3s;
+
+        }
+
+        .btn-apply:hover{
+
+            background:#0E8F6F;
+            transform:translateY(-2px);
+
+        }
+
+        .btn-back{
+
+            border-radius:30px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="apply-card">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-briefcase"></i>
+
+        </div>
+
+        <h2>Apply For Job</h2>
+
+        <p>
+            Fill the application form and upload your cover letter.
+        </p>
+        <form asp-action="Apply" method="post" enctype="multipart/form-data">
+
+            <input type="hidden" asp-for="JobId" />
+
+            <div class="mb-4">
+
+                <label class="form-label fw-bold text-success">
+                    <i class="fa-solid fa-briefcase me-2"></i>
+                    Job Title
+                </label>
+
+                <div class="job-title-box">
+
+                    <input type="text"
+                           readonly
+                           asp-for="JobTitle"
+                           class="form-control border-0 bg-transparent fw-bold fs-5" />
+
+                </div>
+
+            </div>
+
+            <div class="mb-4">
+
+                <label class="form-label fw-bold">
+                    Upload Cover Letter
+                </label>
+
+                <input asp-for="CV"
+                
+                       class="form-control" />
+
+                <span asp-validation-for="CV" class="text-danger"></span>
+
+            </div>
+
+            @* <button type="submit" class="btn btn-success">
+                Apply Now
+            </button> *@
+
+            <div class="text-center mt-4">
+
+                <a asp-action="create"
+                asp-controller="jobseeker"
+                   @* asp-route-id="@item.Id" *@
+                   class="btn btn-success px-4">
+                        Apply Now
+
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

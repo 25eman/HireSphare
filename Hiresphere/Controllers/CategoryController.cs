@@ -23,7 +23,19 @@ namespace Hiresphere.Controllers
             return View(data);
         }
 
-      
+
+
+        // GET: CategoryController
+        public ActionResult userIndex()
+        {
+            var data = catcontext.Category.ToList();
+
+            return View(data);
+        }
+
+
+
+
 
         // GET: CategoryController/Create
         public ActionResult Create()
@@ -38,6 +50,14 @@ namespace Hiresphere.Controllers
             catcontext.SaveChanges();
             return RedirectToAction("index");
         }
+
+
+
+
+
+
+
+
 
         public ActionResult edit(int id)
         {

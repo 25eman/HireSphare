@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Hiresphere")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0dd055c767f4b4595eb64f99884ff268ceb4af6c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Hiresphere")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Hiresphere")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

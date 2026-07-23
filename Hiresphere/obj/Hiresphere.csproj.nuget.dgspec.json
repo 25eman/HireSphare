@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "F:\\HireSphare\\Hiresphere\\Hiresphere.csproj": {}
+    "F:\\vision project\\HireSphare\\Hiresphere\\Hiresphere.csproj": {}
   },
   "projects": {
-    "F:\\HireSphare\\Hiresphere\\Hiresphere.csproj": {
+    "F:\\vision project\\HireSphare\\Hiresphere\\Hiresphere.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "F:\\HireSphare\\Hiresphere\\Hiresphere.csproj",
+        "projectUniqueName": "F:\\vision project\\HireSphare\\Hiresphere\\Hiresphere.csproj",
         "projectName": "Hiresphere",
-        "projectPath": "F:\\HireSphare\\Hiresphere\\Hiresphere.csproj",
+        "projectPath": "F:\\vision project\\HireSphare\\Hiresphere\\Hiresphere.csproj",
         "packagesPath": "C:\\Users\\Kanzul Emaan\\.nuget\\packages\\",
-        "outputPath": "F:\\HireSphare\\Hiresphere\\obj\\",
+        "outputPath": "F:\\vision project\\HireSphare\\Hiresphere\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
